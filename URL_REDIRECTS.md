@@ -7,20 +7,20 @@ The old Wix site used different paths from this rebuild. Without redirects, ever
 | Old Wix URL | New URL | Notes |
 |---|---|---|
 | `/` | `/` | Unchanged |
-| `/about-3` | `/about-us.html` | |
-| `/products` | `/products.html` | |
-| `/general-1` | `/research-development.html` | Old R&D page |
-| `/clients` | `/clients.html` | |
-| `/iso-certifications` | `/iso-certifications.html` | |
-| `/contact-8` | `/careers.html` | Old Careers page |
-| `/contact-1` | `/contact-us.html` | Old Contact page |
+| `/about-3` | `/about-us` | |
+| `/products` | `/products` | |
+| `/general-1` | `/research-development` | Old R&D page |
+| `/clients` | `/clients` | |
+| `/iso-certifications` | `/iso-certifications` | |
+| `/contact-8` | `/careers` | Old Careers page |
+| `/contact-1` | `/contact-us` | Old Contact page |
 | `/index.html` | `/` | Avoids a duplicate home URL |
 
-Old exported file names (only matter if the files were ever published): `home.html` → `/`, `iso-cert.html` → `/iso-certifications.html`, `rnd.html` → `/research-development.html`, `contact.html` → `/contact-us.html`.
+Old exported file names (only matter if the files were ever published): `home.html` → `/`, `iso-cert.html` → `/iso-certifications`, `rnd.html` → `/research-development`, `contact.html` → `/contact-us`.
 
 There is **no "Why UBDetsurf" page**: the original site did not have one, and its content would have had to be invented. The `/why-ubdetsurf.html` file suggested in the brief was therefore not created. If you want it, supply the real content and add it as a page.
 
-For Netlify these are already in the `_redirects` file (the `/index.html` rule is left out: the home page's canonical address covers it). Test every old address on the temporary Netlify address before switching the domain.
+For Netlify these are already in the `_redirects` file, using the short addresses (the `/index.html` rule is left out: the home page's canonical address covers it). The Apache and Nginx examples use the `.html` file names those servers need. Test every old address on the temporary Netlify address before switching the domain.
 
 ## Apache (`.htaccess`)
 
@@ -51,15 +51,13 @@ location = /contact-1           { return 301 /contact-us.html; }
 
 ## Netlify / Cloudflare Pages (`_redirects`)
 
+Since 28 November 2026 the site uses short addresses on Netlify (`/about-us`, not `/about-us.html`); Netlify serves each page at both. `/products`, `/clients` and `/iso-certifications` already exist as pages, so they need no rule.
+
 ```
-/index.html          /                          301
-/about-3             /about-us.html             301
-/products            /products.html             301
-/general-1           /research-development.html 301
-/clients             /clients.html              301
-/iso-certifications  /iso-certifications.html   301
-/contact-8           /careers.html              301
-/contact-1           /contact-us.html           301
+/about-3             /about-us             301
+/general-1           /research-development 301
+/contact-8           /careers              301
+/contact-1           /contact-us           301
 ```
 
 ## After switching

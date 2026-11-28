@@ -1,3 +1,10 @@
+# Security settings for every page and file (Netlify adds HSTS itself).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; style-src-attr 'unsafe-inline'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'
+
 # How long browsers may reuse files before checking again (Netlify).
 # A replaced photo or font needs a new file name, or returning visitors see the old one for up to a week.
 # Pages (.html) keep Netlify's default, so text changes show at once.

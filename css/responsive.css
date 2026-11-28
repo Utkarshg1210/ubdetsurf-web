@@ -110,7 +110,6 @@
   .data-table .subhead th, .data-table .subhead td { display: block; width: 100%; padding: 0; }
 }
 
-/* ---- Print: keep the content, drop chrome ---- */
 /* ---- Home client cards: three across, appearing in turn ---- */
 @media (min-width: 720px) {
   .client-cards { grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
@@ -125,6 +124,32 @@
   .site-header .header-cta { display: none; }
 }
 
+/* ---- Phones: centre section labels and headings; paragraphs and lists stay left ---- */
+@media (max-width: 639px) {
+  :is(.split__copy, .band__grid > div:first-child, .why__intro, .contact-layout > div:first-child, .section-head--left) > .eyebrow {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+  }
+  /* Headings stay ordinary blocks so their words wrap normally. */
+  :is(.split__copy, .band__grid > div:first-child, .why__intro, .contact-layout > div:first-child, .section-head--left) > h2 { text-align: center; }
+  /* Same line on both sides of every one of these labels. */
+  :is(.why__intro, .section-head--left) > .eyebrow::before { display: block !important; }
+
+  /* Header: keep the company name to two lines, with space above and below. */
+  .site-header__brand { gap: 0.6rem; padding-block: 0.6rem; }
+  .site-header .logo { gap: 0.5rem; }
+  .site-header .logo__mark { width: 40px; height: 40px; }
+  .site-header .logo__name { font-size: 0.85rem; }
+  .site-header .logo__tag img { max-width: 120px; }
+  .site-header .header-cta { padding-inline: 0.6rem; font-size: 0.65rem; letter-spacing: 0.04em; }
+
+  /* Home banner buttons: stacked, with room at the sides. */
+  .hero .btn-row { flex-direction: column; align-items: stretch; width: 100%; max-width: 17rem; margin-inline: auto; }
+}
+
+/* ---- Print: keep the content, drop chrome ---- */
 @media print {
   .site-header, .skip-link, .cta-band, .chip-nav, .nav-toggle { display: none !important; }
   body { background: #fff; }

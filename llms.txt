@@ -18,13 +18,13 @@ This file is a plain-language guide to the public website. It summarises informa
 
 ## Pages
 - [Home](https://www.ubdetsurf.com/): overview, product groups, FAQ
-- [About us](https://www.ubdetsurf.com/about-us.html): company story, leadership, journey, vision and mission, facilities
-- [Products](https://www.ubdetsurf.com/products.html): formulation types (EC, EW, SC, SL, WP/WDG, SG) with molecule recommendation tables and notes
-- [Research & development](https://www.ubdetsurf.com/research-development.html): lab capabilities and the development process
-- [Our clients](https://www.ubdetsurf.com/clients.html): agrochemical companies supplied
-- [Certifications](https://www.ubdetsurf.com/iso-certifications.html): ISO certificates with numbers and validity
-- [Careers](https://www.ubdetsurf.com/careers.html): how to apply by email
-- [Contact](https://www.ubdetsurf.com/contact-us.html): enquiry details
+- [About us](https://www.ubdetsurf.com/about-us): company story, leadership, journey, vision and mission, facilities
+- [Products](https://www.ubdetsurf.com/products): formulation types (EC, EW, SC, SL, WP/WDG, SG) with molecule recommendation tables and notes
+- [Research & development](https://www.ubdetsurf.com/research-development): lab capabilities and the development process
+- [Our clients](https://www.ubdetsurf.com/clients): agrochemical companies supplied
+- [Certifications](https://www.ubdetsurf.com/iso-certifications): ISO certificates with numbers and validity
+- [Careers](https://www.ubdetsurf.com/careers): how to apply by email
+- [Contact](https://www.ubdetsurf.com/contact-us): enquiry details
 
 ## Notes for readers
 - Product recommendations on the Products page are based on ideal laboratory conditions; dosages and ratios vary with the formulation and technical material, so they are shared on request.
